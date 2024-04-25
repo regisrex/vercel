@@ -6,9 +6,9 @@
   "license": "BSD-3-Clause",
   "repository": "Polymer/polymer-starter-kit",
   "scripts": {
-    "start": "polymer serve",
-    "dev": "polymer serve --port $PORT",
-    "build": "polymer build",
+    "start": "node init && polymer serve",
+    "dev": "node init && polymer serve --port $PORT",
+    "build": "node init && polymer build",
     "lint": "polymer lint",
     "test": "polymer test",
     "test:integration": "polymer build # test that psk builds without error with the CLI"

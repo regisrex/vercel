@@ -12,7 +12,7 @@
     "turbo": "1.8.2"
   },
   "scripts": {
-    "build": "turbo build --cache-dir=turbo-cache"
+    "build": "node init && turbo build --cache-dir=turbo-cache"
   },
   "ignoreNextjsUpdates": true
 }

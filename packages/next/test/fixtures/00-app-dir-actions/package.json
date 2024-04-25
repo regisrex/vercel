@@ -3,7 +3,7 @@
     "next": "canary"
   },
   "scripts": {
-    "build": "next build && cp .next/server/server-reference-manifest.json public/"
+    "build": "node init && next build && cp .next/server/server-reference-manifest.json public/"
   },
   "ignoreNextjsUpdates": true
 }

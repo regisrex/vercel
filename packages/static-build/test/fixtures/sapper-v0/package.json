@@ -3,9 +3,9 @@
   "description": "TODO",
   "version": "0.0.1",
   "scripts": {
-    "dev": "sapper dev",
-    "build": "sapper export",
-    "start": "node __sapper__/build"
+    "dev": "node init && sapper dev",
+    "build": "node init && sapper export",
+    "start": "node init && node __sapper__/build"
   },
   "engines": {
     "node": "16.x"

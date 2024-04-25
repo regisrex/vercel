@@ -2,9 +2,9 @@
   "name": "blitz-v2",
   "version": "1.0.0",
   "scripts": {
-    "dev": "blitz dev",
-    "build": "blitz build",
-    "start": "blitz start",
+    "dev": "node init && blitz dev",
+    "build": "node init && blitz build",
+    "start": "node init && blitz start",
     "lint": "eslint --ignore-path .gitignore --ext .js,.ts,.tsx .",
     "test": "vitest run --passWithNoTests",
     "test:watch": "vitest",

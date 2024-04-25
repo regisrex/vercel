@@ -55,8 +55,8 @@
     "webpack-dev-server": "3.7.2"
   },
   "scripts": {
-    "build": "au build",
-    "start": "au run",
+    "build": "node init && au build",
+    "start": "node init && au run",
     "test": "au test"
   },
   "engines": {

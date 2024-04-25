@@ -2,7 +2,7 @@
   "name": "32-custom-install-command",
   "version": "0.0.0",
   "scripts": {
-    "build": "next build"
+    "build": "node init && next build"
   },
   "engines": {
     "node": "16.x"

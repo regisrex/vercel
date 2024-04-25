@@ -2,8 +2,8 @@
   "name": "03-with-api-routes",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build"
+    "dev": "node init && next dev",
+    "build": "node init && next build"
   },
   "dependencies": {
     "next": "latest",

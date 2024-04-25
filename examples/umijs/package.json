@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "start": "umi dev",
-    "dev": "umi dev --port $PORT",
-    "build": "umi build",
+    "start": "node init && umi dev",
+    "dev": "node init && umi dev --port $PORT",
+    "build": "node init && umi build",
     "test": "umi test",
     "lint:es": "eslint --ext .js src mock tests",
     "lint:ts": "tslint \"src/**/*.ts\" \"src/**/*.tsx\"",

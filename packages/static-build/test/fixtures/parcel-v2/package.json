@@ -2,8 +2,8 @@
   "name": "parcel-v2",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build"
+    "start": "node init && parcel",
+    "build": "node init && parcel build"
   },
   "dependencies": {
     "parcel": "^2.11.0"

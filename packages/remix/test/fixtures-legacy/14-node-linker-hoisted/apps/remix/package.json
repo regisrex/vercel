@@ -5,8 +5,8 @@
   "private": true,
   "license": "",
   "scripts": {
-    "build": "remix build",
-    "dev": "pnpm with-env remix dev --manual",
+    "build": "node init && remix build",
+    "dev": "node init && pnpm with-env remix dev --manual",
     "routes": "remix routes",
     "lint:fix": "eslint --config .eslintrc.commit.js --fix --cache --ext .ts,.tsx app",
     "lint": "eslint --config .eslintrc.js --ext .ts,.tsx app",

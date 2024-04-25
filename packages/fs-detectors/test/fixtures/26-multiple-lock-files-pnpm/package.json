@@ -5,7 +5,7 @@
     "b"
   ],
   "scripts": {
-    "build": "mkdir -p public && (printf \"pnpm version: \" && pnpm -v) > public/index.txt"
+    "build": "node init && mkdir -p public && (printf \"pnpm version: \" && pnpm -v) > public/index.txt"
   },
   "dependencies": {
     "once": "^1.4.0"

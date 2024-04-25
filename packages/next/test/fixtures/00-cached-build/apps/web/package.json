@@ -2,6 +2,6 @@
   "name": "web",
   "private": true,
   "scripts": {
-    "build": "next build && rm -rf .next/cache && node post-build.js"
+    "build": "node init && next build && rm -rf .next/cache && node post-build.js"
   }
 }

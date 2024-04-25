@@ -15,10 +15,10 @@
   },
   "homepage": "https://github.com/11ty/eleventy-base-blog#readme",
   "scripts": {
-    "build": "eleventy",
+    "build": "node init && eleventy",
     "watch": "eleventy --watch",
     "serve": "eleventy --serve",
-    "start": "eleventy --serve",
+    "start": "node init && eleventy --serve",
     "debug": "DEBUG=* eleventy"
   },
   "devDependencies": {

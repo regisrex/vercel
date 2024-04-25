@@ -1,9 +1,9 @@
 {
   "scripts": {
     "examples": "docusaurus-examples",
-    "start": "docusaurus-start",
-    "dev": "docusaurus-start --port $PORT",
-    "build": "docusaurus-build",
+    "start": "node init && docusaurus-start",
+    "dev": "node init && docusaurus-start --port $PORT",
+    "build": "node init && docusaurus-build",
     "publish-gh-pages": "docusaurus-publish",
     "write-translations": "docusaurus-write-translations",
     "version": "docusaurus-version",

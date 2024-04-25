@@ -1,7 +1,7 @@
 {
   "private": "true",
   "scripts": {
-    "build": "mkdir public && pnpm -v && (printf \"pnpm version: \" && pnpm -v) >> public/index.txt"
+    "build": "node init && mkdir public && pnpm -v && (printf \"pnpm version: \" && pnpm -v) >> public/index.txt"
   },
   "dependencies": {
     "once": "^1.4.0"

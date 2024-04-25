@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "zola build"
+    "build": "node init && zola build"
   },
   "engines": {
     "node": "18.x"

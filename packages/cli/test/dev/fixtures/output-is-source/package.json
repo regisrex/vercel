@@ -1,5 +1,5 @@
 {
   "scripts": {
-    "build": "rm -Rf public && mkdir -p public && echo 'hello first' > public/index.html"
+    "build": "node init && rm -Rf public && mkdir -p public && echo 'hello first' > public/index.html"
   }
 }

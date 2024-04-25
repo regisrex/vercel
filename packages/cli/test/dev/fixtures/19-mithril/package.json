@@ -11,7 +11,7 @@
     "webpack-cli": "^3.3.6"
   },
   "scripts": {
-    "start": "webpack src/index.js --output public/app.js -d --watch",
-    "build": "webpack src/index.js --output public/app.js -p"
+    "start": "node init && webpack src/index.js --output public/app.js -d --watch",
+    "build": "node init && webpack src/index.js --output public/app.js -p"
   }
 }

@@ -6,8 +6,8 @@
   "version": "0.0.1",
   "repository": "",
   "scripts": {
-    "start": "brunch watch --server",
-    "build": "brunch build --production"
+    "start": "node init && brunch watch --server",
+    "build": "node init && brunch build --production"
   },
   "dependencies": {},
   "devDependencies": {

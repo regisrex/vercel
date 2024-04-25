@@ -2,6 +2,6 @@
   "name": "10-build-output-v2",
   "private": true,
   "scripts": {
-    "build": "node build.js"
+    "build": "node init && node build.js"
   }
 }

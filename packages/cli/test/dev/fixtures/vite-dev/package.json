@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "vite build",
+    "build": "node init && vite build",
     "serve": "vite preview"
   },
   "dependencies": {

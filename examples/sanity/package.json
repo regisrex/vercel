@@ -4,11 +4,11 @@
   "version": "1.0.0",
   "description": "This is the public list of examples for **Vercel**",
   "main": "package.json",
-  "author": "Knut Melvær <knut@sanity.io>",
+  "author": "Knut Melv\u00e6r <knut@sanity.io>",
   "license": "UNLICENSED",
   "scripts": {
-    "start": "sanity start",
-    "build": "sanity build"
+    "start": "node init && sanity start",
+    "build": "node init && sanity build"
   },
   "keywords": [
     "sanity"

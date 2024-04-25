@@ -11,7 +11,7 @@
     "directory": "packages/remix"
   },
   "scripts": {
-    "build": "node ../../utils/build-builder.mjs",
+    "build": "node init && node ../../utils/build-builder.mjs",
     "test": "jest --reporters=default --reporters=jest-junit --env node --verbose --bail --runInBand",
     "test-unit": "pnpm test test/unit.*test.*",
     "test-e2e": "pnpm test test/integration-*.test.ts",

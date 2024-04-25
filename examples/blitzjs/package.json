@@ -2,9 +2,9 @@
   "name": "blitzjs",
   "version": "1.0.0",
   "scripts": {
-    "start": "blitz start",
+    "start": "node init && blitz start",
     "studio": "blitz db studio",
-    "build": "blitz build",
+    "build": "node init && blitz build",
     "lint": "eslint --ignore-path .gitignore --ext .js,.ts,.tsx .",
     "test": "echo \"No tests yet\""
   },

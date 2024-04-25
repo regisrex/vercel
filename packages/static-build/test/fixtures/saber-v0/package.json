@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "saber",
-    "build": "saber build"
+    "dev": "node init && saber",
+    "build": "node init && saber build"
   },
   "engines": {
     "node": "16.x"

@@ -3,7 +3,7 @@
   "private": "true",
   "main": "index.js",
   "scripts": {
-    "build": "remix build"
+    "build": "node init && remix build"
   },
   "dependencies": {
     "@remix-run/node": "^1.14.0",

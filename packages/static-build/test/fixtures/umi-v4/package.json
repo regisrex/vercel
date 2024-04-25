@@ -2,11 +2,11 @@
   "private": true,
   "author": "Trek Glowacki <trek.glowacki@vercel.com>",
   "scripts": {
-    "dev": "umi dev",
-    "build": "umi build",
+    "dev": "node init && umi dev",
+    "build": "node init && umi build",
     "postinstall": "umi setup",
     "setup": "umi setup",
-    "start": "npm run dev"
+    "start": "node init && npm run dev"
   },
   "dependencies": {
     "umi": "^4.1.1"

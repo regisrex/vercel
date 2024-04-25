@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "nuxt --port $PORT",
-    "build": "nuxt build",
-    "start": "nuxt start",
+    "dev": "node init && nuxt --port $PORT",
+    "build": "node init && nuxt build",
+    "start": "node init && nuxt start",
     "generate": "nuxt generate"
   },
   "dependencies": {

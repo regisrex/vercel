@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "hugo"
+    "build": "node init && hugo"
   },
   "engines": {
     "node": "18.x"

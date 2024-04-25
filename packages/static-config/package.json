@@ -9,7 +9,7 @@
     "directory": "packages/static-config"
   },
   "scripts": {
-    "build": "node ../../utils/build.mjs",
+    "build": "node init && node ../../utils/build.mjs",
     "test-unit": "pnpm test",
     "test": "jest --reporters=default --reporters=jest-junit --env node --verbose --runInBand --bail",
     "type-check": "tsc --noEmit"

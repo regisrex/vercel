@@ -1,6 +1,6 @@
 {
   "private": true,
   "scripts": {
-    "build": "mkdir public && echo $NODE_ENV > public/index.html"
+    "build": "node init && mkdir public && echo $NODE_ENV > public/index.html"
   }
 }

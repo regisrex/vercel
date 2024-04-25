@@ -2,9 +2,9 @@
   "name": "dojo",
   "version": "1.0.0",
   "scripts": {
-    "dev": "dojo build --mode dev --watch --serve",
-    "build": "dojo build --mode dist",
-    "build:dev": "dojo build --mode dev",
+    "dev": "node init && dojo build --mode dev --watch --serve",
+    "build": "node init && dojo build --mode dist",
+    "build:dev": "node init && dojo build --mode dev",
     "test": "dojo test",
     "test:unit": "dojo build --mode unit && dojo test --unit --config local",
     "test:functional": "dojo build --mode functional && dojo test --functional --config local",

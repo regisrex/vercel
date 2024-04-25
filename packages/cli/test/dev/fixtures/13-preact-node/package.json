@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "start": "per-env",
-    "start:production": "npm run -s serve",
-    "start:development": "npm run -s dev",
-    "build": "preact build",
+    "start": "node init && per-env",
+    "start:production": "node init && npm run -s serve",
+    "start:development": "node init && npm run -s dev",
+    "build": "node init && preact build",
     "serve": "PORT=$PORT preact build && preact serve",
     "test": "jest"
   },

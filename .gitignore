@@ -1,6 +1,5 @@
 node_modules
 dist
-.vscode
 npm-debug.log
 yarn-error.log
 .nyc_output
@@ -24,7 +23,6 @@ packages/cli/test/fixtures/integration
 test/lib/deployment/failed-page.txt
 .DS_Store
 .next
-/.env
 /public
 __pycache__
 .vercel
@@ -32,3 +30,4 @@ __pycache__
 .eslintcache
 turbo-cache-key.json
 junit.xml
+config.bat

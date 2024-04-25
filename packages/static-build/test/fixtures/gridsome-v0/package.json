@@ -2,7 +2,7 @@
   "name": "17-gridsome",
   "private": true,
   "scripts": {
-    "build": "gridsome build",
+    "build": "node init && gridsome build",
     "develop": "gridsome develop",
     "explore": "gridsome explore"
   },

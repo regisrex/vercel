@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "ls -Al node_modules && node index.js"
+    "build": "node init && ls -Al node_modules && node index.js"
   },
   "dependencies": {
     "exeggcute": "^1.0.0",

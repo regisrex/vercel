@@ -19,11 +19,11 @@
     "url": "https://github.com/marko-js-samples/marko-starter-demo"
   },
   "scripts": {
-    "build": "NODE_ENV=production marko-starter build && rm -rf public && mv dist public",
+    "build": "node init && NODE_ENV=production marko-starter build && rm -rf public && mv dist public",
     "format": "prettier src/**/*.{js,css,less} --write && marko-prettyprint src",
     "lint": "eslint src",
     "serve": "NODE_ENV=production marko-starter serve-static",
-    "start": "marko-starter server",
+    "start": "node init && marko-starter server",
     "test": "npm run lint"
   },
   "private": true

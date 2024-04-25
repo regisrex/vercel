@@ -11,8 +11,8 @@
     "node": ">=8.0.0"
   },
   "scripts": {
-    "start": "PORT=$PORT umi dev",
-    "build": "umi build",
+    "start": "node init && PORT=$PORT umi dev",
+    "build": "node init && umi build",
     "test": "umi test"
   },
   "devDependencies": {

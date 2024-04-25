@@ -5,8 +5,8 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo run dev --parallel",
+    "build": "node init && turbo run build",
+    "dev": "node init && turbo run dev --parallel",
     "format": "prettier --write .",
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck"

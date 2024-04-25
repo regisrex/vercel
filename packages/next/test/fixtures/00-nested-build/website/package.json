@@ -7,6 +7,6 @@
     "react-dom": "latest"
   },
   "scripts": {
-    "build": "next build website-preview"
+    "build": "node init && next build website-preview"
   }
 }

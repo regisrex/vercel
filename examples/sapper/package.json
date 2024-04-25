@@ -2,9 +2,9 @@
   "name": "sapper",
   "private": true,
   "scripts": {
-    "start": "sapper dev",
-    "dev": "sapper dev --port $PORT",
-    "build": "sapper export",
+    "start": "node init && sapper dev",
+    "dev": "node init && sapper dev --port $PORT",
+    "build": "node init && sapper export",
     "cy:run": "cypress run",
     "cy:open": "cypress open",
     "test": "run-p --race dev cy:run"

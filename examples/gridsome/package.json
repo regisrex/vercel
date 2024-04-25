@@ -2,9 +2,9 @@
   "name": "gridsome",
   "private": true,
   "scripts": {
-    "build": "gridsome build",
+    "build": "node init && gridsome build",
     "develop": "gridsome develop",
-    "dev": "gridsome develop --port $PORT",
+    "dev": "node init && gridsome develop --port $PORT",
     "explore": "gridsome explore"
   },
   "dependencies": {

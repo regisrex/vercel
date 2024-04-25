@@ -6,9 +6,9 @@
   "version": "0.0.1",
   "repository": "",
   "scripts": {
-    "start": "brunch watch --server",
-    "dev": "brunch watch --server --port $PORT",
-    "build": "brunch build --production"
+    "start": "node init && brunch watch --server",
+    "dev": "node init && brunch watch --server --port $PORT",
+    "build": "node init && brunch build --production"
   },
   "dependencies": {},
   "devDependencies": {

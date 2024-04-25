@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "./build.sh"
+    "build": "node init && ./build.sh"
   },
   "engines": {
     "node": "18.x"

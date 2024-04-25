@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "pelican && mv output public"
+    "build": "node init && pelican && mv output public"
   },
   "engines": {
     "node": "18.x"

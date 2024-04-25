@@ -3,8 +3,8 @@
   "private": true,
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build"
+    "start": "node init && parcel",
+    "build": "node init && parcel build"
   },
   "devDependencies": {
     "parcel": "^2.8.3"

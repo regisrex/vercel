@@ -1,5 +1,5 @@
 {
   "scripts": {
-    "build": "rm -Rf dist && cp -r public dist"
+    "build": "node init && rm -Rf dist && cp -r public dist"
   }
 }

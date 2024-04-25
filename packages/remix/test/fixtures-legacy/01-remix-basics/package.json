@@ -5,9 +5,9 @@
   "license": "",
   "sideEffects": false,
   "scripts": {
-    "build": "remix build",
-    "dev": "remix dev",
-    "start": "remix-serve build"
+    "build": "node init && remix build",
+    "dev": "node init && remix dev",
+    "start": "node init && remix-serve build"
   },
   "dependencies": {
     "@remix-run/node": "1.15.0",

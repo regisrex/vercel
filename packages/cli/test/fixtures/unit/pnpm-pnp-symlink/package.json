@@ -2,7 +2,7 @@
   "private": "true",
   "name": "pnpm-pnp-symlink",
   "scripts": {
-    "build": "node index.js"
+    "build": "node init && node index.js"
   },
   "dependencies": {
     "exeggcute": "^1.0.0",

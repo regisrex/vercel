@@ -10,7 +10,7 @@
     "directory": "packages/hydrogen"
   },
   "scripts": {
-    "build": "node ../../utils/build-builder.mjs",
+    "build": "node init && node ../../utils/build-builder.mjs",
     "test-e2e": "pnpm test test/test.js",
     "test": "jest --reporters=default --reporters=jest-junit --env node --verbose --bail --runInBand",
     "type-check": "tsc --noEmit"

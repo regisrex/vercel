@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "mkdir -p public && echo 'legacy peer deps' > public/index.txt"
+    "build": "node init && mkdir -p public && echo 'legacy peer deps' > public/index.txt"
   },
   "packageManager": "npm@6.14.17",
   "dependencies": {

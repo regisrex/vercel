@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "pages/index.js",
   "scripts": {
-    "dev": "nuxt dev",
+    "dev": "node init && nuxt dev",
     "generate": "nuxt generate"
   },
   "keywords": [],

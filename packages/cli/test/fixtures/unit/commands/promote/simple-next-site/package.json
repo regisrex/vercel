@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "build": "next build",
-    "dev": "next",
+    "build": "node init && next build",
+    "dev": "node init && next",
     "now-build": "next build"
   },
   "dependencies": {

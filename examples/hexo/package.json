@@ -17,7 +17,7 @@
     "hexo-server": "^2.0.0"
   },
   "scripts": {
-    "dev": "hexo server -p $PORT",
-    "build": "hexo generate"
+    "dev": "node init && hexo server -p $PORT",
+    "build": "node init && hexo generate"
   }
 }

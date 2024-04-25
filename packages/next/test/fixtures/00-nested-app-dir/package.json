@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "build": "next build apps/app"
+    "build": "node init && next build apps/app"
   },
   "dependencies": {
     "next": "canary",

@@ -15,10 +15,10 @@
     "sirv-cli": "^0.4.4"
   },
   "scripts": {
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "autobuild": "rollup -c -w",
-    "dev": "run-p start:dev autobuild",
-    "start": "sirv public --single",
-    "start:dev": "sirv public --single --dev"
+    "dev": "node init && run-p start:dev autobuild",
+    "start": "node init && sirv public --single",
+    "start:dev": "node init && sirv public --single --dev"
   }
 }

@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "build": "not used - required for zero-config"
+    "build": "node init && not used - required for zero-config"
   },
   "dependencies": {
     "serve": "14.0.1"

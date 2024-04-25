@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "mkdocs build && mv site public"
+    "build": "node init && mkdocs build && mv site public"
   },
   "engines": {
     "node": "18.x"

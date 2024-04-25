@@ -7,9 +7,9 @@
     "react-dom": "16.14.0"
   },
   "scripts": {
-    "build": "gatsby build",
+    "build": "node init && gatsby build",
     "develop": "gatsby develop",
-    "start": "gatsby develop",
+    "start": "node init && gatsby develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean"
   },

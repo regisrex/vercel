@@ -4,8 +4,8 @@
   "sideEffects": false,
   "type": "module",
   "scripts": {
-    "build": "remix vite:build",
-    "dev": "remix vite:dev",
+    "build": "node init && remix vite:build",
+    "dev": "node init && remix vite:dev",
     "typecheck": "tsc"
   },
   "dependencies": {
